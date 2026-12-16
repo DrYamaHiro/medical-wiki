@@ -8,8 +8,6 @@ title: "更新情報"
 
 キュアステーションでの対応可否を確認しやすいよう、利用案内を見直しました。
 
-以下の3件は12月16日時点ではレビュー中で、公開版には未反映です。
-
 - [計算ツール・診療情報](https://github.com/DrYamaHiro/medical-wiki/pull/1)　UACR・UPCRの計算を追加し、睡眠時無呼吸の診断とCPAPの算定要件、薬剤・救急の記載を見直しました。
 - [内部リンク](https://github.com/DrYamaHiro/medical-wiki/pull/2)　疾患別ページから計算ツールや薬剤情報へのリンクを修正しました。
 - [予防接種](https://github.com/DrYamaHiro/medical-wiki/pull/3)　経鼻生ワクチンと注射生ワクチンの接種間隔に関する記載を見直しました。
