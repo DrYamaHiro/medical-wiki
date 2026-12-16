@@ -1,4 +1,5 @@
 // @ts-check
+import legacyLinks from './legacyLinks.cjs';
 import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
@@ -59,7 +60,9 @@ const config = {
       'classic',
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
+        pages: { beforeDefaultRemarkPlugins: [legacyLinks] },
         docs: {
+          beforeDefaultRemarkPlugins: [legacyLinks],
           sidebarPath: './sidebars.js',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
