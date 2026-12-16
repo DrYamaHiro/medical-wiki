@@ -1,0 +1,28 @@
+---
+id: uacr
+title: "UACR（尿アルブミン/クレアチニン比）"
+sidebar_label: "UACR"
+sidebar_position: 5
+hide_table_of_contents: true
+description: "随時尿の尿アルブミンと尿クレアチニンからUACRを計算し、CKD重症度分類の蛋白尿区分を判定します。"
+keywords: ["UACR", "尿アルブミン", "アルブミン/クレアチニン比", "微量アルブミン尿", "アルブミン尿", "糖尿病性腎症", "DKD", "CKD", "腎臓"]
+---
+
+import UrineRatioCalculator from '@site/src/components/ClinicalCalc/UrineRatioCalculator';
+
+# UACR計算ツール
+
+同一の随時尿から尿アルブミン/クレアチニン比を求めます。糖尿病関連腎臓病の区分を表示します。
+
+<UrineRatioCalculator kind="UACR" />
+
+単回値でCKDの診断・病期や紹介の要否は確定できません。経時変化、原疾患、血尿、eGFRなどを併せて評価します。
+
+出典：[日本腎臓学会 CKD診療ガイド2024（CKD重症度分類）](https://cdn.jsn.or.jp/medic/guideline/pdf/guide/1-178_v3.pdf#page=36)
+
+## 関連ページ
+
+- [糖尿病性腎症（DKD）](../../110-diabetes/e112-diabetic-kidney-disease-dkd.mdx)
+- [慢性腎臓病（CKD）](../../270-Nephrology/n189-chronic-kidney-disease-ckd.mdx)
+- [eGFR計算ツール](./egfr.mdx)
+- [UPCR計算ツール](./upcr.mdx)

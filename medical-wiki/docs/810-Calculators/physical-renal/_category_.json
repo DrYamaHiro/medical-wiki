@@ -4,6 +4,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "BMI、eGFR、Ccr、CPI（C-peptide Index）"
+    "description": "BMI、eGFR、Ccr、CPI（C-peptide Index）、UACR（尿アルブミン/Cr比）、UPCR（尿蛋白/Cr比）"
   }
 }

@@ -1,0 +1,29 @@
+---
+id: upcr
+title: "UPCR（尿蛋白/クレアチニン比）"
+sidebar_label: "UPCR"
+sidebar_position: 6
+hide_table_of_contents: true
+description: "随時尿の尿蛋白と尿クレアチニンからUPCRを計算し、CKD重症度分類の蛋白尿区分を判定します。"
+keywords: ["UPCR", "尿蛋白", "蛋白/クレアチニン比", "蛋白尿", "尿蛋白定量", "CKD", "ネフローゼ", "腎臓"]
+---
+
+import UrineRatioCalculator from '@site/src/components/ClinicalCalc/UrineRatioCalculator';
+
+# UPCR計算ツール
+
+同一の随時尿から尿蛋白/クレアチニン比を求めます。腎炎・高血圧性腎硬化症などの区分を表示します。糖尿病関連腎臓病では[UACR](./uacr.mdx)を参照してください。
+
+<UrineRatioCalculator kind="UPCR" />
+
+単回値でCKDの診断・病期や紹介の要否は確定できません。経時変化、原疾患、血尿、eGFRなどを併せて評価します。
+
+出典：[日本腎臓学会 CKD診療ガイド2024（CKD重症度分類）](https://cdn.jsn.or.jp/medic/guideline/pdf/guide/1-178_v3.pdf#page=36)
+
+## 関連ページ
+
+- [慢性腎臓病（CKD）](../../270-Nephrology/n189-chronic-kidney-disease-ckd.mdx)
+- [ネフローゼ症候群](../../270-Nephrology/n049-nephrotic-syndrome.mdx)
+- [糖尿病性腎症（DKD）](../../110-diabetes/e112-diabetic-kidney-disease-dkd.mdx)
+- [eGFR計算ツール](./egfr.mdx)
+- [UACR計算ツール](./uacr.mdx)
